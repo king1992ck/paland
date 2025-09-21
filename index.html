@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEGIROL</title>
+    <link rel="icon" href="pics/favicon.svg" type="image/svg+xml" sizes="any">
+    <link rel="icon" type="image/png" href="pics/logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Pasek nawigacyjny -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="pics/logo.png" alt="Logo platformy inwestycyjnej" class="logo-img">
+                <h2 class="brand-name">DEGIROL</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Strona główna</a></li>
+                <li><a href="#products">Produkty</a></li>
+                <li><a href="#pricing">Wizja firmy</a></li>
+                <li><a href="#experts">Zespół ekspertów</a></li>
+                <li><a href="#about">O nas</a></li>
+                <li><a href="#contact">Pobierz APP</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-secondary">Zaloguj się</button>
+                <a href="investment-form.html" class="btn-primary">Rozpocznij inwestowanie</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Główny obszar treści -->
+    <main>
+        <!-- Sekcja hero -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>Profesjonalna platforma inwestycyjna</h1>
+                    <p>Ciesz się niskimi opłatami, przejrzystymi cenami i profesjonalnymi narzędziami inwestycyjnymi. Handluj akcjami, ETF-ami i opcjami na rynkach globalnych.</p>
+
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">1M+</span>
+                            <span class="stat-label">Aktywni użytkownicy</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Rynki globalne</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">€0</span>
+                            <span class="stat-label">Opłaty za konto</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="carousel-container">
+                        <div class="carousel-wrapper">
+                                               <div class="carousel-slide active">
+                       <img src="pics/1.png" alt="Obraz inwestycyjny 1">
+                       <div class="image-caption">Wybór ponad 3 milionów użytkowników</div>
+                   </div>
+                                                         <div class="carousel-slide">
+                                 <img src="pics/2.png" alt="Obraz inwestycyjny 2">
+                                 <div class="image-caption">Bonus za otwarcie konta: brak stałych opłat transakcyjnych</div>
+                             </div>
+                                                         <div class="carousel-slide">
+                                 <img src="pics/3.png" alt="Obraz inwestycyjny 3">
+                                 <div class="image-caption">Profesjonalne oprogramowanie transakcyjne, szybsze transakcje</div>
+                             </div>
+                        </div>
+                        <div class="carousel-indicators">
+                            <span class="indicator active" data-slide="0"></span>
+                            <span class="indicator" data-slide="1"></span>
+                            <span class="indicator" data-slide="2"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja funkcji -->
+        <section class="features">
+            <div class="container">
+                <h2>Dlaczego wybrać nas</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Profesjonalna platforma transakcyjna</h3>
+                        <p>Zaawansowane narzędzia wykresów, dane w czasie rzeczywistym i funkcje analizy profesjonalnej, pomagające w podejmowaniu mądrych decyzji inwestycyjnych.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>Inteligentne transakcje AI</h3>
+                        <p>Wykorzystując zaawansowane algorytmy sztucznej inteligencji, oferujemy inteligentne rekomendacje inwestycyjne i zautomatyzowane strategie transakcyjne, czyniąc inwestycje bardziej precyzyjnymi i efektywnymi.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Bezpieczeństwo i niezawodność</h3>
+                        <p>Twoje środki i inwestycje są chronione przez surowe regulacje, zapewniając bezpieczeństwo transakcji.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-coins"></i>
+                        </div>
+                        <h3>Przejrzyste ceny</h3>
+                        <p>Przejrzysta struktura opłat, brak ukrytych kosztów, pozwalająca w pełni zrozumieć koszty inwestycji.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja produktów -->
+        <section id="products" class="products">
+            <div class="container">
+                <h2>Produkty inwestycyjne</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Handel akcjami</h3>
+                        <p>Kupuj i sprzedawaj akcje na głównych giełdach światowych, ciesz się danymi rynkowymi w czasie rzeczywistym i profesjonalnymi narzędziami analitycznymi.</p>
+                        <ul>
+                            <li>Dane rynkowe w czasie rzeczywistym</li>
+                            <li>Profesjonalne narzędzia analityczne</li>
+                            <li>Dostęp do rynków globalnych</li>
+                        </ul>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h3>Inwestycje ETF</h3>
+                        <p>Inwestuj w zdywersyfikowane portfele ETF, zmniejszając ryzyko i uzyskując stabilne długoterminowe zwroty.</p>
+                        <ul>
+                            <li>Zdywersyfikowany portfel inwestycyjny</li>
+                            <li>Niskie opłaty zarządzania</li>
+                            <li>Elastyczny handel</li>
+                        </ul>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-icon">
+                            <i class="fas fa-options"></i>
+                        </div>
+                        <h3>Handel opcjami</h3>
+                        <p>Zaawansowane strategie opcyjne, oferujące doświadczonym inwestorom więcej możliwości inwestycyjnych.</p>
+                        <ul>
+                            <li>Zaawansowane narzędzia strategiczne</li>
+                            <li>Funkcje zarządzania ryzykiem</li>
+                            <li>Profesjonalne wsparcie edukacyjne</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja wizji firmy -->
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <h2>Wizja firmy</h2>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Napędzane innowacjami</h3>
+                        <p>Wykorzystujemy sztuczną inteligencję (AI) do codziennej analizy rynków globalnych w czasie rzeczywistym oraz przetwarzania i analizy danych rynkowych, oferując inwestorom rozbudowane opcje inwestycyjne. Dzięki platformie opartej na zaawansowanym oprogramowaniu AI, inwestorzy mogą uzyskiwać dostęp do ponad 45 giełd w 30 krajach na całym świecie – wszystko z jednego miejsca.</p>
+                       
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="featured-badge">Kluczowe</div>
+                        <div class="feature-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Niezmienne wartości</h3>
+                        <p>Naszą wizją jest umożliwienie każdemu pasjonatowi finansów na świecie uczestnictwa w świecie inwestycji. Wierzymy, że każdy, kto bierze odpowiedzialność za swoją finansową przyszłość, posiada niezachwianą wiarę w inwestowanie, wytrwałość w działaniu oraz determinację w realizacji celów, zasługuje na profesjonalne wsparcie. DEGIROL jest tym przewodnikiem – rozpościeramy żagle i prowadzemy naszych klientów ku zwycięstwu i pomyślności finansowej.</p>
+                        
+                    </div>
+                    <div class="pricing-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Wsparcie zespołu</h3>
+                        <p>Zapewniamy powszechny dostęp do analiz rynkowych w czasie rzeczywistym, opracowywanych przez zespół doświadczonych analityków i niezależnych brokerów. Monitorujemy kluczowe rynki – od akcji i funduszy, po kryptowaluty – aby dostarczać naszym klientom nie tylko trafne strategie inwestycyjne, ale także praktyczne wsparcie i poczucie bezpieczeństwa na każdym kroku.</p>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja opinii użytkowników -->
+        <section class="testimonials">
+            <div class="container">
+                <h2>Uznanie klientów</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card" data-delay="0">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/m1.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Dzięki platformie DEGIROL zyskałem prosty i wygodny dostęp do globalnych rynków inwestycyjnych. Zaawansowana analiza AI jest niezwykle dokładna, co pozwala mi podejmować pewne i przemyślane decyzje inwestycyjne. To narzędzie, które naprawdę wyróżnia się na tle innych rozwiązań"</p>
+                                <div class="testimonial-author">
+                                    <span>Doświadczony Inwestor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="200">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/f1.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Jako początkująca inwestorka, dzięki zasobom edukacyjnym DEGIROL oraz wsparciu profesjonalnego zespołu szybko się rozwinęłam. Dziś potrafię już samodzielnie podejmować decyzje inwestycyjne. To doświadczenie dało mi pewność i niezależność w świecie inwestycji."</p>
+                                <div class="testimonial-author">
+                                    <span>Początkująca Inwestorka</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="400">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/m2.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Przejrzysty system cenowy DEGIROL oraz brak ukrytych opłat to dla mnie ogromna zaleta. Wszystkie koszty inwestycji są jasno przedstawione, a platforma rzeczywiście stawia klienta na pierwszym miejscu – to buduje zaufanie."</p>
+                                <div class="testimonial-author">
+                                    <span>Dyrektor Finansowy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="600">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/f2.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Możliwości globalnego dostępu do rynków oferowane przez DEGIROL zrobiły na mnie ogromne wrażenie. Na jednej platformie mogę inwestować w wysokiej jakości aktywa z wielu krajów, co jest niezwykle wygodne."</p>
+                                <div class="testimonial-author">
+                                    <span>Doradca Inwestycyjny</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="800">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/m3.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Funkcja inteligentnych rekomendacji inwestycyjnych opartych na AI pomogła mi zoptymalizować portfel, a stopa zwrotu wyraźnie wzrosła. To najlepszy dowód na wartość innowacji technologicznych."</p>
+                                <div class="testimonial-author">
+                                    <span>Trader Kwantowy</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="1000">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/m4.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Profesjonalizm zespołu obsługi klienta przewyższył moje oczekiwania, a wsparcie dostępne 24/7 pozwala mi uzyskać pomoc w każdej chwili – takie doświadczenie serwisowe jest naprawdę wyjątkowe."</p>
+                                <div class="testimonial-author">
+                                    <span>Inwestor Indywidualny</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="1200">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/m5.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Doświadczenie korzystania z aplikacji mobilnej jest niezwykle płynne, dzięki czemu mogę łatwo zarządzać moimi inwestycjami niezależnie od miejsca – to w pełni odpowiada współczesnemu stylowi życia."</p>
+                                <div class="testimonial-author">
+                                    <span>Specjalista IT</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="1400">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/f3.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Jako mała inwestorka, bardzo cenię sobie DEGIROL za niskie progi wejścia i możliwość dywersyfikacji. Dzięki temu mogę bezpiecznie rozłożyć ryzyko i dążyć do stabilnego wzrostu. To naprawdę świetne rozwiązanie!"</p>
+                                <div class="testimonial-author">
+                                    <span>Mała Inwestorka</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="1600">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/m6.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Jako inwestor, szczególnie cenię sobie bezpieczeństwo i zgodność z regulacjami, które oferuje DEGIROL. Pewność, że powierzone środki są bezpieczne, to podstawa. DEGIROL radzi sobie z tym znakomicie."</p>
+                                <div class="testimonial-author">
+                                    <span>Ekspert Zarządzania Ryzykiem</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="1800">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/f4.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"DEGIROL to dla mnie więcej niż platforma inwestycyjna – to prawdziwa społeczność, w której mogę się rozwijać. Dzięki wymianie doświadczeń i wiedzy z innymi inwestorami, stale poszerzam swoje kompetencje. To bezcenne w drodze do sukcesu."</p>
+                                <div class="testimonial-author">
+                                    <span>Edukator Inwestycyjny</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="2000">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/investor1.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Międzynarodowy charakter platformy DEGIROL robi wrażenie. Wielojęzyczne wsparcie i usługi dopasowane do lokalnych rynków sprawiają, że inwestycje za granicą są niezwykle proste i przejrzyste. To właśnie wyróżnia profesjonalną platformę na globalnym rynku."</p>
+                                <div class="testimonial-author">
+                                    <span>Doradca Zagranicznych Inwestycji</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card" data-delay="2200">
+                        <div class="testimonial-content">
+                            <div class="testimonial-avatar">
+                                <img src="pics/avatars/investor2.jpg" alt="Avatar" class="testimonial-avatar-img">
+                            </div>
+                            <div class="testimonial-text">
+                                <p>"Edukacyjny system DEGIROL jest naprawdę imponujący! Dzięki przejrzystym materiałom – od podstaw inwestowania po zaawansowane strategie – przeszłam drogę od początkującej do świadomej inwestorki. To nieocenione wsparcie na każdym etapie."</p>
+                                <div class="testimonial-author">
+                                    <span>Gospodyni Domowa</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja zespołu ekspertów -->
+        <section id="experts" class="experts">
+            <div class="container">
+                <h2>Zespół ekspertów</h2>
+                <div class="experts-grid">
+                    <div class="expert-card">
+                        <div class="expert-image">
+                            <img src="pics/Lech.jpg" alt="Profesor Lech" class="expert-img">
+                        </div>
+                        <div class="expert-info">
+                            <h3>Profesor Lech</h3>
+                            <div class="expert-details">
+                                <p class="expert-age">Wiek: 45 lat</p>
+                                <p class="expert-birthplace">Urodzony w Warszawie, Polska</p>
+                                <p class="expert-languages">Biegle włada językiem polskim, angielskim i holenderskim</p>
+                            </div>
+                            <div class="expert-education">
+                                <h4>Wykształcenie</h4>
+                                <ul>
+                                    <li>2003 - Ukończył studia na Uniwersytecie Kozminski w Polsce</li>
+                                    <li>2006 - Uzyskał tytuł magistra w dziedzinie ekonomii i zarządzania finansami na Uniwersytecie w Tilburgu w Holandii</li>
+                                    <li>Uzyskał certyfikaty CFA i FRM</li>
+                                </ul>
+                            </div>
+                            <div class="expert-experience">
+                                <h4>Doświadczenie zawodowe</h4>
+                                <ul>
+                                    <li>2003-2006: Doradca inwestycyjny ds. rynku akcji w mBank Dom Maklerski</li>
+                                    <li>2017-obecnie: Starszy analityk w holenderskiej firmie DEGIRO</li>
+                                    <li>Obecnie odpowiedzialny za działalność spółki zależnej DEGIROL w Polsce</li>
+                                </ul>
+                            </div>
+                            <div class="expert-expertise">
+                                <h4>Obszary specjalizacji</h4>
+                                <p>Bardzo bogate doświadczenie w handlu produktami finansowymi takimi jak akcje, fundusze, kontrakty terminowe i kryptowaluty</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="expert-card">
+                        <div class="expert-image">
+                            <img src="pics/Agnieszka.jpg" alt="Asystentka profesora Agnieszka" class="expert-img">
+                        </div>
+                        <div class="expert-info">
+                            <h3>Asystentka profesora Agnieszka</h3>
+                            <div class="expert-details">
+                                <p class="expert-age">Wiek: 31 lat</p>
+                                <p class="expert-education-simple">Absolwentka Uniwersytetu Kozminski</p>
+                            </div>
+                            <div class="expert-experience">
+                                <h4>Doświadczenie zawodowe</h4>
+                                <p>Po ukończeniu studiów nieprzerwanie współpracuje z profesorem Lechem, wspierając go w analizach finansowych i badaniach strategii inwestycyjnych, odgrywając ważną rolę w zespole.</p>
+                            </div>
+                            <div class="expert-expertise">
+                                <h4>Specjalizacje</h4>
+                                <p>Posiada solidne podstawy teoretyczne w dziedzinie finansów i bogate doświadczenie praktyczne, specjalizuje się w analizie danych i zarządzaniu portfelem inwestycyjnym.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja o nas -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>O nas</h2>
+                        <p>DEGIROL to jeden z liderów europejskiego rynku inwestycyjnego.</p>
+                        <p>Jako część renomowanej holenderskiej instytucji maklerskiej DEGIRO, oferujemy inwestorom bezpieczny i nowoczesny dostęp do globalnych rynków finansowych.</p>
+                        <p>Dzięki wykorzystaniu sztucznej inteligencji i analizy big data, pomagamy inwestorom z krajów Unii Europejskiej podejmować trafniejsze decyzje i maksymalizować swoje zyski.</p>
+                        <div class="about-stats">
+                            <div class="about-stat">
+                                <span class="stat-number">15+</span>
+                                <span class="stat-label">Lat doświadczenia w branży</span>
+                            </div>
+                            <div class="about-stat">
+                                <span class="stat-number">€50B+</span>
+                                <span class="stat-label">Zarządzane aktywa</span>
+                            </div>
+                            <div class="about-stat">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Wsparcie klientów</span>
+                            </div>
+                        </div>
+                    </div>
+                                         <div class="about-image">
+                         <img src="pics/professional.png" alt="Zespół profesjonalistów" class="about-professional-img">
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sekcja pobierania aplikacji -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Pobierz APP</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="app-download-section">
+                            <h3>Pobierz aplikację DEGIROL już teraz</h3>
+                            <p>Zarządzaj swoim portfelem inwestycyjnym w dowolnym miejscu i czasie, ciesz się profesjonalnym doświadczeniem transakcyjnym</p>
+                            <div class="app-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>Handel mobilny</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>Kursy w czasie rzeczywistym</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Bezpieczeństwo i niezawodność</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-bell"></i>
+                                    <span>Inteligentne powiadomienia</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="official-contact">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4>Oficjalny adres e-mail</h4>
+                                    <p><a href="mailto:degirol2014@gmail.com">degirol2014@gmail.com</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="app-download-buttons">
+                        <div class="download-buttons">
+                            <a href="https://apps.apple.com" class="download-btn app-store" target="_blank">
+                                <i class="fab fa-apple"></i>
+                                <div class="download-text">
+                                    <small>Download on the</small>
+                                    <strong>App Store</strong>
+                                </div>
+                            </a>
+                            <a href="https://play.google.com" class="download-btn google-play" target="_blank">
+                                <i class="fab fa-google-play"></i>
+                                <div class="download-text">
+                                    <small>GET IT ON</small>
+                                    <strong>Google Play</strong>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="app-stats">
+                            <div class="stat">
+                                <span class="stat-number">4.8</span>
+                                <span class="stat-label">Średnia ocena</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">100K+</span>
+                                <span class="stat-label">Pobrania</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">24/7</span>
+                                <span class="stat-label">Wsparcie online</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Stopka -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Platforma inwestycyjna</h4>
+                    <p>Profesjonalna platforma inwestycyjna online, oferująca dostęp do rynków globalnych i profesjonalne narzędzia inwestycyjne.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Produkty</h4>
+                    <ul>
+                        <li><a href="#">Handel akcjami</a></li>
+                        <li><a href="#">Inwestycje ETF</a></li>
+                        <li><a href="#">Handel opcjami</a></li>
+                        <li><a href="#">Inwestycje w fundusze</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Wsparcie</h4>
+                    <ul>
+                        <li><a href="#">Centrum pomocy</a></li>
+                        <li><a href="#">Pobierz APP</a></li>
+                        <li><a href="#">Często zadawane pytania</a></li>
+                        <li><a href="#">Przewodnik użytkownika</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Prawne</h4>
+                    <ul>
+                        <li><a href="#">Polityka prywatności</a></li>
+                        <li><a href="#">Warunki usługi</a></li>
+                        <li><a href="#">Ujawnienie ryzyka</a></li>
+                        <li><a href="#">Informacje regulacyjne</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Platforma inwestycyjna. Wszystkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
